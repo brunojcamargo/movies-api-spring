@@ -24,6 +24,11 @@ public class Movie {
 
     private Double rating;
 
+    @Column(name = "imdb_id")
+    private String imdbId;
+
+    private String imdbData;
+
     public Movie() {}
 
     public Movie(String title, String description, Integer releaseYear, Double rating) {
@@ -47,4 +52,10 @@ public class Movie {
 
     public Double getRating() { return rating; }
     public void setRating(Double rating) { this.rating = rating; }
+
+    public String getImdbId() { return imdbId; }
+    public void setImdbId(String imdbId) { this.imdbId = imdbId; }
+
+    public String getImdbData() { return imdbId; }
+    public void setImdbData(String imdbData) { this.imdbId = imdbData; }
 }

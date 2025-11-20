@@ -19,6 +19,8 @@ public class MovieRequestDTO {
     @Max(value = 10, message = "rating máximo é 10")
     private Double rating;
 
+    private String imdbId;
+
     public MovieRequestDTO() {}
 
     public String getTitle() { return title; }
@@ -32,4 +34,7 @@ public class MovieRequestDTO {
 
     public Double getRating() { return rating; }
     public void setRating(Double rating) { this.rating = rating; }
+
+    public String getImdbId() { return imdbId; }
+    public void setImdbId(String imdbId) { this.imdbId = imdbId; }
 }
